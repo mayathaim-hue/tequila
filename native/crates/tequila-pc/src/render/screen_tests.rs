@@ -579,7 +579,7 @@ fn the_picture_is_cooler_or_warmer_under_the_interface() {
     assert!(said.is_empty(), "{}", said.join(" | "));
 }
 
-/// Dark parts get lighter and bright ones do not, nor does the interface, nor anything on a screen in HDR.
+/// Dark parts get lighter and bright ones do not, nor does the interface.
 #[test]
 fn dark_parts_of_the_picture_are_lifted() {
     let Some(gpu) = Gpu::get() else { return };
@@ -596,11 +596,43 @@ fn dark_parts_of_the_picture_are_lifted() {
         assert!(near(eight(at(&shot, x, 2)), [want.round() as i32; 3], 1), "{x}: {:x} for {want}", at(&shot, x, 2));
         assert_eq!(at(&shot, x, 0), 0xff00_0000, "the interface");
     }
-    let mut plain = Pass::new(&gpu.device).unwrap();
+    let said = gpu.complaints();
+    assert!(said.is_empty(), "{}", said.join(" | "));
+}
+
+/// On a screen in HDR they get more light, by up to four times: black stays black, and from 40 nits on the picture stays to the bit.
+#[test]
+fn dark_parts_of_a_bright_picture_get_more_light() {
+    let Some(gpu) = Gpu::get() else { return };
+    const SIZE: [u32; 2] = [64, 4];
+    let textures = Textures::new(&gpu.device).unwrap();
+    // Greys from nothing to about 1,500 nits.
+    let under = texture(&gpu, &textures, 0x100, SIZE, 24, |x: u32, _: u32| 3 << 30 | (x * 13) * 0x10_0401);
+    let over = texture(&gpu, &textures, 0x200, SIZE, 28, |_, y| if y == 0 { 0xff00_0000 } else { 0 });
+    let [mut most, mut half, mut plain] = [(); 3].map(|()| Pass::new(&gpu.device).unwrap());
+    most.wanted = || Wanted { lift: 0.3, ..PLAIN };
+    half.wanted = || Wanted { lift: 0.15, ..PLAIN };
     plain.wanted = || PLAIN;
     let ten_bits = DXGI_FORMAT_R10G10B10A2_UNORM;
-    let [bright, want] = [&mut pass, &mut plain].map(|p| drawn(&gpu, p, SIZE, ten_bits, 100.0, &under, false, None));
-    assert_eq!(bright.rows, want.rows);
+    let [most, half, plain] = [&mut most, &mut half, &mut plain].map(|p| drawn(&gpu, p, SIZE, ten_bits, 200.0, &under, true, Some(&over)));
+    let grey = |shot: &Shot, x: u32| (at(shot, x, 2) & 1023) as i32;
+    assert_eq!([grey(&most, 0), grey(&half, 0)], [0, 0], "black");
+    let (mut dark, mut lit) = (0, 0);
+    for x in 1..SIZE[0] {
+        let had = light(grey(&plain, x));
+        assert!(grey(&most, x) > grey(&most, x - 1) && grey(&half, x) > grey(&half, x - 1), "{x}: what was brighter is brighter");
+        assert_eq!(at(&most, x, 0), at(&plain, x, 0), "the interface");
+        if had >= 40.0 {
+            assert_eq!([at(&most, x, 2), at(&half, x, 2)], [at(&plain, x, 2); 2], "{had} nits");
+            lit += 1;
+        } else if (0.05..0.5).contains(&had) {
+            // (Ten bits are coarse down there.)
+            let [by_most, by_half] = [&most, &half].map(|shot| light(grey(shot, x)) / had);
+            assert!((by_most - 4.0).abs() < 0.2 && (by_half - 2.5).abs() < 0.15, "{had} nits: {by_most} and {by_half} times");
+            dark += 1;
+        }
+    }
+    assert!(dark >= 3 && lit >= 20, "{dark} dark ones, {lit} bright ones");
     let said = gpu.complaints();
     assert!(said.is_empty(), "{}", said.join(" | "));
 }

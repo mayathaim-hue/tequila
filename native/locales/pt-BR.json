@@ -820,7 +820,7 @@
         "look.start.screen_overlay.label": "Sobreposição de tela",
         "look.start.sensitivity.about": "Quanto a câmera gira com o movimento do mouse (1 é o padrão da camada).",
         "look.start.sensitivity.label": "Sensibilidade do mouse",
-        "look.start.shadow_lift.about": "Clareia os pixels escuros da cena antes da interface. 0% é desligado, 100% é a maior elevação. Só sem HDR. Aplica na hora e salva sem reiniciar.",
+        "look.start.shadow_lift.about": "Clareia os pixels escuros da cena antes da interface. 0% é desligado, 100% é a maior elevação. Aplica na hora e salva sem reiniciar.",
         "look.start.shadow_lift.label": "Elevação cinza das sombras",
         "look.start.shadow_lift.max": "100% (máximo)",
         "look.start.shadow_lift.off": "0% (desligado)",

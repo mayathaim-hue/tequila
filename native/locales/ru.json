@@ -823,7 +823,7 @@
         "look.start.screen_overlay.label": "Наложение на экран",
         "look.start.sensitivity.about": "Скорость поворота камеры от движения мыши (1 — значение по умолчанию).",
         "look.start.sensitivity.label": "Чувствительность мыши",
-        "look.start.shadow_lift.about": "Осветляет тёмные пиксели сцены до интерфейса. 0% — выкл, 100% — максимум. Только без HDR. Применяется сразу и сохраняется без перезапуска.",
+        "look.start.shadow_lift.about": "Осветляет тёмные пиксели сцены до интерфейса. 0% — выкл, 100% — максимум. Применяется сразу и сохраняется без перезапуска.",
         "look.start.shadow_lift.label": "Серый подъём теней",
         "look.start.shadow_lift.max": "100% (макс.)",
         "look.start.shadow_lift.off": "0% (выкл)",

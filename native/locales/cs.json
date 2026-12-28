@@ -820,7 +820,7 @@
         "look.start.screen_overlay.label": "Překrytí obrazovky",
         "look.start.sensitivity.about": "Určuje, o kolik se kamera při pohybu myši otočí. Výchozí hodnota Tequilau je 1.",
         "look.start.sensitivity.label": "Citlivost myši",
-        "look.start.shadow_lift.about": "Zesvětlí tmavé pixely scény před vykreslením rozhraní. Hodnota 0 % efekt vypne, 100 % znamená nejsilnější zesvětlení směrem k šedé. Jen pro obraz bez HDR. Změna se projeví ihned a uloží se bez restartu.",
+        "look.start.shadow_lift.about": "Zesvětlí tmavé pixely scény před vykreslením rozhraní. Hodnota 0 % efekt vypne, 100 % znamená nejsilnější zesvětlení směrem k šedé. Změna se projeví ihned a uloží se bez restartu.",
         "look.start.shadow_lift.label": "Zesvětlení stínů do šeda",
         "look.start.shadow_lift.max": "100% (maximum)",
         "look.start.shadow_lift.off": "0% (vypnuto)",

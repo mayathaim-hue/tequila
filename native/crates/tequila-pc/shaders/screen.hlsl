@@ -21,7 +21,7 @@ cbuffer C : register(b0) {
     float by;
     // How much of the height is black, from above and from below, beside the interface.
     float beside;
-    // How much lighter its dark parts get, on an ordinary screen (from Darner's planes.rs, GPL-3.0-or-later).
+    // How much lighter its dark parts get: on an ordinary screen from Darner's planes.rs (GPL-3.0-or-later), on one in HDR as `lifted` has it.
     float lift;
     // On an ordinary screen: how many nits of a picture made for one in HDR are its white.
     float ordinary;
@@ -143,6 +143,16 @@ float3 renodx(float3 nits) {
     return pq(clamp(graded, 0.0, peak_ratio) * pw);
 }
 
+// The dark parts of a picture for a screen in HDR, lighter: its light is multiplied, by up to four times below half a nit and by less and less up to
+// `LIT` nits, from where on it stays to the bit. So black stays black, colours keep their hue, and neither white nor the highlights move.
+static const float LIT = 40.0;
+
+float3 lifted(float3 c) {
+    float3 nits = nits_of(c);
+    float y = dot(nits, float3(0.2627, 0.6780, 0.0593));
+    return y > 0.0 && y < LIT ? pq(nits * (1.0 + 10.0 * lift * (1.0 - smoothstep(-1.0, log2(LIT), log2(y))))) : c;
+}
+
 float4 texel(float4 pixel : SV_Position) : SV_Target {
     float2 at = pixel.xy - origin;
     if (any(at < 0.0) || any(at >= size))
@@ -156,7 +166,9 @@ float4 texel(float4 pixel : SV_Position) : SV_Target {
     float3 more = times * tint;
     if (any(more != 1.0))
         c.rgb = white > 0.0 ? pq(nits_of(c.rgb) * more) : pow(saturate(pow(max(c.rgb, 0.0), 2.2) * more), 1.0 / 2.2);
-    if (lift > 0.0 && !(white > 0.0)) {
+    if (lift > 0.0 && white > 0.0) {
+        c.rgb = lifted(c.rgb);
+    } else if (lift > 0.0) {
         float dark = saturate(1.0 - 2.0 * max(c.r, max(c.g, c.b)));
         c.rgb += lift * dark * dark;
     }

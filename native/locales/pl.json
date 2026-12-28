@@ -820,7 +820,7 @@
         "look.start.screen_overlay.label": "Nakładka ekranu",
         "look.start.sensitivity.about": "Jak bardzo obraca się kamera przy ruchu myszy (1 to wartość domyślna warstwy).",
         "look.start.sensitivity.label": "Czułość myszy",
-        "look.start.shadow_lift.about": "Rozjaśnia ciemne piksele sceny przed interfejsem. 0% to wył., 100% to największe rozjaśnienie. Tylko bez HDR. Działa od razu i zapisuje się bez restartu.",
+        "look.start.shadow_lift.about": "Rozjaśnia ciemne piksele sceny przed interfejsem. 0% to wył., 100% to największe rozjaśnienie. Działa od razu i zapisuje się bez restartu.",
         "look.start.shadow_lift.label": "Szare rozjaśnienie cieni",
         "look.start.shadow_lift.max": "100% (maks.)",
         "look.start.shadow_lift.off": "0% (wył.)",

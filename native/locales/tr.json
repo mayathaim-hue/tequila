@@ -821,7 +821,7 @@
         "look.start.screen_overlay.label": "Ekran katmanı",
         "look.start.sensitivity.about": "Fare hareketine göre kameranın dönme miktarı (varsayılan 1).",
         "look.start.sensitivity.label": "Fare hassasiyeti",
-        "look.start.shadow_lift.about": "Sahnenin karanlık piksellerini arayüzden önce aydınlatır. %0 kapalı, %100 en yüksek gri kaldırma. Yalnızca HDR olmadan. Hemen uygulanır, yeniden başlatmadan kaydedilir.",
+        "look.start.shadow_lift.about": "Sahnenin karanlık piksellerini arayüzden önce aydınlatır. %0 kapalı, %100 en yüksek gri kaldırma. Hemen uygulanır, yeniden başlatmadan kaydedilir.",
         "look.start.shadow_lift.label": "Gri gölge kaldırma",
         "look.start.shadow_lift.max": "%100 (en yüksek)",
         "look.start.shadow_lift.off": "%0 (kapalı)",

@@ -857,7 +857,7 @@
         "look.start.screen_overlay.label": "Screen overlay",
         "look.start.sensitivity.about": "How far the camera turns for the mouse’s movement (1 is the layer’s default).",
         "look.start.sensitivity.label": "Mouse sensitivity",
-        "look.start.shadow_lift.about": "Brightens dark scene pixels before the interface. 0% is off, 100% is the most gray lift. Picture without HDR only. Applies live and saves without restarting.",
+        "look.start.shadow_lift.about": "Brightens dark scene pixels before the interface. 0% is off, 100% is the most gray lift. Applies live and saves without restarting.",
         "look.start.shadow_lift.label": "Gray shadow lift",
         "look.start.shadow_lift.max": "100% (most)",
         "look.start.shadow_lift.off": "0% (off)",

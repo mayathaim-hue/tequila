@@ -824,7 +824,7 @@
         "look.start.screen_overlay.label": "Calque d'écran",
         "look.start.sensitivity.about": "Rotation de la caméra par mouvement de souris (1 par défaut).",
         "look.start.sensitivity.label": "Sensibilité de la souris",
-        "look.start.shadow_lift.about": "Éclaircit les pixels sombres de la scène avant l’interface. 0 % désactive, 100 % est le relèvement maximal. Sans HDR uniquement. S’applique immédiatement et s’enregistre sans redémarrer.",
+        "look.start.shadow_lift.about": "Éclaircit les pixels sombres de la scène avant l’interface. 0 % désactive, 100 % est le relèvement maximal. S’applique immédiatement et s’enregistre sans redémarrer.",
         "look.start.shadow_lift.label": "Relèvement gris des ombres",
         "look.start.shadow_lift.max": "100 % (max.)",
         "look.start.shadow_lift.off": "0 % (désactivé)",

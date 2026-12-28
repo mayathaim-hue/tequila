@@ -824,7 +824,7 @@
         "look.start.screen_overlay.label": "Bildschirm-Overlay",
         "look.start.sensitivity.about": "Wie weit sich die Kamera pro Mausbewegung dreht (1 ist Standard).",
         "look.start.sensitivity.label": "Mausempfindlichkeit",
-        "look.start.shadow_lift.about": "Hellt dunkle Bildpunkte der Szene vor der Oberfläche auf. 0 % ist aus, 100 % die stärkste Anhebung. Nur ohne HDR. Wirkt sofort und wird ohne Neustart gespeichert.",
+        "look.start.shadow_lift.about": "Hellt dunkle Bildpunkte der Szene vor der Oberfläche auf. 0 % ist aus, 100 % die stärkste Anhebung. Wirkt sofort und wird ohne Neustart gespeichert.",
         "look.start.shadow_lift.label": "Graue Schattenanhebung",
         "look.start.shadow_lift.max": "100 % (max.)",
         "look.start.shadow_lift.off": "0 % (aus)",

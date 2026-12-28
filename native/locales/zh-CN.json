@@ -824,7 +824,7 @@
         "look.start.screen_overlay.label": "屏幕叠加层",
         "look.start.sensitivity.about": "鼠标移动时镜头转动的幅度（默认 1）。",
         "look.start.sensitivity.label": "鼠标灵敏度",
-        "look.start.shadow_lift.about": "在界面之前提亮场景中的暗像素。0% 为关，100% 为最大提亮。仅限非 HDR 画面。立即生效，无需重启即可保存。",
+        "look.start.shadow_lift.about": "在界面之前提亮场景中的暗像素。0% 为关，100% 为最大提亮。立即生效，无需重启即可保存。",
         "look.start.shadow_lift.label": "灰色阴影提亮",
         "look.start.shadow_lift.max": "100%（最大）",
         "look.start.shadow_lift.off": "0%（关）",

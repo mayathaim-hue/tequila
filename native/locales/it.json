@@ -821,7 +821,7 @@
         "look.start.screen_overlay.label": "Sovrapposizione schermo",
         "look.start.sensitivity.about": "Di quanto ruota la telecamera per il movimento del mouse (1 è il valore predefinito del layer).",
         "look.start.sensitivity.label": "Sensibilità del mouse",
-        "look.start.shadow_lift.about": "Schiarisce i pixel scuri della scena prima dell’interfaccia. 0% è spento, 100% il massimo. Solo senza HDR. Si applica subito e si salva senza riavviare.",
+        "look.start.shadow_lift.about": "Schiarisce i pixel scuri della scena prima dell’interfaccia. 0% è spento, 100% il massimo. Si applica subito e si salva senza riavviare.",
         "look.start.shadow_lift.label": "Schiarimento grigio delle ombre",
         "look.start.shadow_lift.max": "100% (massimo)",
         "look.start.shadow_lift.off": "0% (off)",

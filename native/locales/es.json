@@ -822,7 +822,7 @@
         "look.start.screen_overlay.label": "Capa sobre la pantalla",
         "look.start.sensitivity.about": "Cuánto gira la cámara al mover el ratón (1 es el valor por defecto).",
         "look.start.sensitivity.label": "Sensibilidad del ratón",
-        "look.start.shadow_lift.about": "Aclara los píxeles oscuros de la escena antes de la interfaz. 0 % es desactivado, 100 % la mayor elevación gris. Solo sin HDR. Se aplica al instante y se guarda sin reiniciar.",
+        "look.start.shadow_lift.about": "Aclara los píxeles oscuros de la escena antes de la interfaz. 0 % es desactivado, 100 % la mayor elevación gris. Se aplica al instante y se guarda sin reiniciar.",
         "look.start.shadow_lift.label": "Elevación gris de sombras",
         "look.start.shadow_lift.max": "100 % (máximo)",
         "look.start.shadow_lift.off": "0 % (desactivado)",
