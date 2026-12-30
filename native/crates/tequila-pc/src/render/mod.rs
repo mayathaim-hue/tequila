@@ -79,6 +79,7 @@ mod files_tiles;
 pub mod frames;
 pub(crate) mod fsr;
 mod fsrfg;
+mod gaps;
 #[path = "handles.rs"]
 mod handle_api;
 // Keep the file identity at the two ends of a streamed handle's lifetime.
